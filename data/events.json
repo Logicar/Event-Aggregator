@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T16:35:27+08:00",
-  "count": 14,
+  "generated_at": "2026-11-29T16:05:54+08:00",
+  "count": 13,
   "events": [
     {
       "id": "evt_20261210_b62c47b0b1754883",
@@ -186,36 +186,6 @@
       "institution": "中国药学会",
       "organizer_type": "society",
       "registration_url": "https://www.cpa.org.cn/?do=info&cid=79156",
-      "registration_requirements": [],
-      "materials": []
-    },
-    {
-      "id": "evt_20261128_973ea1feaa5806d1",
-      "title": "2026年智能创意与数字艺术学术年会会议通知（第一轮）",
-      "type": "conference",
-      "domains": [
-        "AI4Science"
-      ],
-      "province": "浙江",
-      "city": "杭州",
-      "venue": "浙江大学校友企业总部经济园（杭州市余杭区龙舟北路76号）",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "url": "https://www.caai.cn/site/content/11500.html",
-      "source_url": "https://www.caai.cn/site/term/14.html",
-      "source_name": "中国人工智能学会",
-      "source_type": "website",
-      "status": "ongoing",
-      "fields": [
-        "人工智能",
-        "AI4Science"
-      ],
-      "keywords": [],
-      "tags": [],
-      "organizer": "中国人工智能学会（CAAI）",
-      "institution": "中国人工智能学会（CAAI）",
-      "organizer_type": "society",
-      "registration_url": "https://www.caai.cn/site/content/11500.html",
       "registration_requirements": [],
       "materials": []
     },

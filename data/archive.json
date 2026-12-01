@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T17:14:44+08:00",
-  "count": 43,
+  "generated_at": "2026-12-02T00:50:46+08:00",
+  "count": 47,
   "events": [
     {
       "id": "evt_20261127_79b91cfa35915fc5",
@@ -74,80 +74,6 @@
           "type": "summary",
           "title": "原文/回顾入口",
           "url": "https://www.cpa.org.cn/?do=info&cid=79160"
-        }
-      ]
-    },
-    {
-      "id": "evt_20261120_115ecbd3b59768e9",
-      "title": "关于举办第十九届药物制剂学术大会的通知（第三轮）",
-      "type": "conference",
-      "domains": [
-        "医学药学"
-      ],
-      "province": "北京",
-      "city": "北京",
-      "venue": "北京市东城区天坛西里2号（100050）",
-      "start_date": "2026-11-20",
-      "end_date": "2026-11-22",
-      "url": "https://www.cpa.org.cn/?do=info&cid=79154",
-      "source_url": "https://www.cpa.org.cn/?do=infolist&classid=270",
-      "source_name": "中国药学会",
-      "source_type": "website",
-      "status": "ended",
-      "fields": [
-        "药学",
-        "临床药学",
-        "药物制剂"
-      ],
-      "keywords": [],
-      "tags": [],
-      "organizer": "中国药学会",
-      "institution": "中国药学会",
-      "organizer_type": "society",
-      "registration_url": "https://www.cpa.org.cn/?do=info&cid=79154",
-      "registration_requirements": [],
-      "materials": [
-        {
-          "type": "summary",
-          "title": "原文/回顾入口",
-          "url": "https://www.cpa.org.cn/?do=info&cid=79154"
-        }
-      ]
-    },
-    {
-      "id": "evt_20261103_d5b9b16a606c526a",
-      "title": "关于举办中国药学会海洋药物专业委员会第十七届学术年会的通知（第三轮）",
-      "type": "conference",
-      "domains": [
-        "医学药学"
-      ],
-      "province": "山东",
-      "city": "济南",
-      "venue": "待确认",
-      "start_date": "2026-11-03",
-      "end_date": "2026-11-03",
-      "url": "https://www.cpa.org.cn/?do=info&cid=79153",
-      "source_url": "https://www.cpa.org.cn/?do=infolist&classid=270",
-      "source_name": "中国药学会",
-      "source_type": "website",
-      "status": "ended",
-      "fields": [
-        "药学",
-        "临床药学",
-        "药物制剂"
-      ],
-      "keywords": [],
-      "tags": [],
-      "organizer": "中国药学会",
-      "institution": "中国药学会",
-      "organizer_type": "society",
-      "registration_url": "https://www.cpa.org.cn/?do=info&cid=79153",
-      "registration_requirements": [],
-      "materials": [
-        {
-          "type": "summary",
-          "title": "原文/回顾入口",
-          "url": "https://www.cpa.org.cn/?do=info&cid=79153"
         }
       ]
     },
@@ -295,6 +221,41 @@
       ]
     },
     {
+      "id": "evt_20261101_6db963296490b5ae",
+      "title": "时空病理国际论坛/暨时空病理联盟会议",
+      "type": "conference",
+      "domains": [
+        "生命科学"
+      ],
+      "province": "重庆",
+      "city": "重庆",
+      "venue": "重庆",
+      "start_date": "2026-11-01",
+      "end_date": "2026-11-30",
+      "url": "https://www.gsc.ac.cn/site-cciubsofficial/c199",
+      "source_url": "https://www.gsc.ac.cn/site-cciubsofficial/c199",
+      "source_name": "中国遗传学会",
+      "source_type": "website",
+      "status": "ended",
+      "fields": [
+        "遗传学"
+      ],
+      "keywords": [],
+      "tags": [],
+      "organizer": "中国遗传学会（时空细胞组学分会）",
+      "institution": "中国遗传学会（时空细胞组学分会）",
+      "organizer_type": "society",
+      "registration_url": "https://www.gsc.ac.cn/site-cciubsofficial/c199",
+      "registration_requirements": [],
+      "materials": [
+        {
+          "type": "summary",
+          "title": "原文/回顾入口",
+          "url": "https://www.gsc.ac.cn/site-cciubsofficial/c199"
+        }
+      ]
+    },
+    {
       "id": "evt_20260601_6255795a1df253e8",
       "title": "感染时空组学国际研讨会",
       "type": "conference",
@@ -306,6 +267,41 @@
       "venue": "北京",
       "start_date": "2026-06-01",
       "end_date": "2026-06-30",
+      "url": "https://www.gsc.ac.cn/site-cciubsofficial/c199",
+      "source_url": "https://www.gsc.ac.cn/site-cciubsofficial/c199",
+      "source_name": "中国遗传学会",
+      "source_type": "website",
+      "status": "ended",
+      "fields": [
+        "遗传学"
+      ],
+      "keywords": [],
+      "tags": [],
+      "organizer": "中国遗传学会（时空细胞组学分会）",
+      "institution": "中国遗传学会（时空细胞组学分会）",
+      "organizer_type": "society",
+      "registration_url": "https://www.gsc.ac.cn/site-cciubsofficial/c199",
+      "registration_requirements": [],
+      "materials": [
+        {
+          "type": "summary",
+          "title": "原文/回顾入口",
+          "url": "https://www.gsc.ac.cn/site-cciubsofficial/c199"
+        }
+      ]
+    },
+    {
+      "id": "evt_20261101_9ea69b3abe326fae",
+      "title": "心脑血管时空组学国际研讨会",
+      "type": "conference",
+      "domains": [
+        "生命科学"
+      ],
+      "province": "北京",
+      "city": "北京",
+      "venue": "北京",
+      "start_date": "2026-11-01",
+      "end_date": "2026-11-30",
       "url": "https://www.gsc.ac.cn/site-cciubsofficial/c199",
       "source_url": "https://www.gsc.ac.cn/site-cciubsofficial/c199",
       "source_name": "中国遗传学会",
@@ -388,6 +384,41 @@
       "tags": [],
       "organizer": "中国遗传学会（遗传护理分会）",
       "institution": "中国遗传学会（遗传护理分会）",
+      "organizer_type": "society",
+      "registration_url": "https://www.gsc.ac.cn/site-cciubsofficial/c199",
+      "registration_requirements": [],
+      "materials": [
+        {
+          "type": "summary",
+          "title": "原文/回顾入口",
+          "url": "https://www.gsc.ac.cn/site-cciubsofficial/c199"
+        }
+      ]
+    },
+    {
+      "id": "evt_20261101_3acc4fe9e4fd0587",
+      "title": "中国遗传学会动物遗传专业委员会2026年学术年会",
+      "type": "conference",
+      "domains": [
+        "生命科学"
+      ],
+      "province": "广东",
+      "city": "佛山",
+      "venue": "广东省佛山市",
+      "start_date": "2026-11-01",
+      "end_date": "2026-11-30",
+      "url": "https://www.gsc.ac.cn/site-cciubsofficial/c199",
+      "source_url": "https://www.gsc.ac.cn/site-cciubsofficial/c199",
+      "source_name": "中国遗传学会",
+      "source_type": "website",
+      "status": "ended",
+      "fields": [
+        "遗传学"
+      ],
+      "keywords": [],
+      "tags": [],
+      "organizer": "中国遗传学会（动物遗传专业委员会）",
+      "institution": "中国遗传学会（动物遗传专业委员会）",
       "organizer_type": "society",
       "registration_url": "https://www.gsc.ac.cn/site-cciubsofficial/c199",
       "registration_requirements": [],
@@ -1065,6 +1096,41 @@
       ]
     },
     {
+      "id": "evt_20261101_a6f724ddc019ced0",
+      "title": "眼科细胞基因治疗论坛",
+      "type": "conference",
+      "domains": [
+        "生命科学"
+      ],
+      "province": "北京",
+      "city": "北京",
+      "venue": "北京市",
+      "start_date": "2026-11-01",
+      "end_date": "2026-11-30",
+      "url": "https://www.gsc.ac.cn/site-cciubsofficial/c199",
+      "source_url": "https://www.gsc.ac.cn/site-cciubsofficial/c199",
+      "source_name": "中国遗传学会",
+      "source_type": "website",
+      "status": "ended",
+      "fields": [
+        "遗传学"
+      ],
+      "keywords": [],
+      "tags": [],
+      "organizer": "中国遗传学会（眼科遗传病研究专业委员会）",
+      "institution": "中国遗传学会（眼科遗传病研究专业委员会）",
+      "organizer_type": "society",
+      "registration_url": "https://www.gsc.ac.cn/site-cciubsofficial/c199",
+      "registration_requirements": [],
+      "materials": [
+        {
+          "type": "summary",
+          "title": "原文/回顾入口",
+          "url": "https://www.gsc.ac.cn/site-cciubsofficial/c199"
+        }
+      ]
+    },
+    {
       "id": "evt_20260501_47b593f724e3d996",
       "title": "基因组医学论坛",
       "type": "conference",
@@ -1170,6 +1236,41 @@
       ]
     },
     {
+      "id": "evt_20261101_8c09395b9cff0eb8",
+      "title": "中国遗传学会遗传诊断分会年会",
+      "type": "conference",
+      "domains": [
+        "生命科学"
+      ],
+      "province": "待确认",
+      "city": "待确认",
+      "venue": "贵州",
+      "start_date": "2026-11-01",
+      "end_date": "2026-11-30",
+      "url": "https://www.gsc.ac.cn/site-cciubsofficial/c199",
+      "source_url": "https://www.gsc.ac.cn/site-cciubsofficial/c199",
+      "source_name": "中国遗传学会",
+      "source_type": "website",
+      "status": "ended",
+      "fields": [
+        "遗传学"
+      ],
+      "keywords": [],
+      "tags": [],
+      "organizer": "中国遗传学会（遗传诊断分会）",
+      "institution": "中国遗传学会（遗传诊断分会）",
+      "organizer_type": "society",
+      "registration_url": "https://www.gsc.ac.cn/site-cciubsofficial/c199",
+      "registration_requirements": [],
+      "materials": [
+        {
+          "type": "summary",
+          "title": "原文/回顾入口",
+          "url": "https://www.gsc.ac.cn/site-cciubsofficial/c199"
+        }
+      ]
+    },
+    {
       "id": "evt_20260501_e6960a1f454a45eb",
       "title": "出生缺陷与遗传咨询学习班",
       "type": "conference",
@@ -1251,6 +1352,41 @@
       "venue": "上海",
       "start_date": "2026-06-01",
       "end_date": "2026-06-30",
+      "url": "https://www.gsc.ac.cn/site-cciubsofficial/c199",
+      "source_url": "https://www.gsc.ac.cn/site-cciubsofficial/c199",
+      "source_name": "中国遗传学会",
+      "source_type": "website",
+      "status": "ended",
+      "fields": [
+        "遗传学"
+      ],
+      "keywords": [],
+      "tags": [],
+      "organizer": "中国遗传学会（标准化技术委员会）",
+      "institution": "中国遗传学会（标准化技术委员会）",
+      "organizer_type": "society",
+      "registration_url": "https://www.gsc.ac.cn/site-cciubsofficial/c199",
+      "registration_requirements": [],
+      "materials": [
+        {
+          "type": "summary",
+          "title": "原文/回顾入口",
+          "url": "https://www.gsc.ac.cn/site-cciubsofficial/c199"
+        }
+      ]
+    },
+    {
+      "id": "evt_20261101_4b8cc9b4df6d7aba",
+      "title": "中国遗传学会团体标准立项审查会议",
+      "type": "conference",
+      "domains": [
+        "生命科学"
+      ],
+      "province": "上海",
+      "city": "上海",
+      "venue": "上海",
+      "start_date": "2026-11-01",
+      "end_date": "2026-11-30",
       "url": "https://www.gsc.ac.cn/site-cciubsofficial/c199",
       "source_url": "https://www.gsc.ac.cn/site-cciubsofficial/c199",
       "source_name": "中国遗传学会",

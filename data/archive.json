@@ -1,8 +1,119 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T16:22:41+08:00",
-  "count": 47,
+  "generated_at": "2026-12-07T17:15:34+08:00",
+  "count": 50,
   "events": [
+    {
+      "id": "evt_20261204_3abbf9eb59538ba5",
+      "title": "关于召开2026年中国药学会药物经济学专业委员会学术年会暨第十届药物经济学青年学者交流会的通知（第二轮）",
+      "type": "conference",
+      "domains": [
+        "医学药学"
+      ],
+      "province": "上海",
+      "city": "上海",
+      "venue": "上海龙之梦酒店（地址：上海市长宁区延安西路1116",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-06",
+      "url": "https://www.cpa.org.cn/?do=info&cid=79213",
+      "source_url": "https://www.cpa.org.cn/?do=infolist&classid=270",
+      "source_name": "中国药学会",
+      "source_type": "website",
+      "status": "ended",
+      "fields": [
+        "药学",
+        "临床药学",
+        "药物制剂"
+      ],
+      "keywords": [],
+      "tags": [],
+      "organizer": "中国药学会",
+      "institution": "中国药学会",
+      "organizer_type": "society",
+      "registration_url": "https://www.cpa.org.cn/?do=info&cid=79213",
+      "registration_requirements": [],
+      "materials": [
+        {
+          "type": "summary",
+          "title": "原文/回顾入口",
+          "url": "https://www.cpa.org.cn/?do=info&cid=79213"
+        }
+      ]
+    },
+    {
+      "id": "evt_20261204_4cc273d80419e622",
+      "title": "关于举办中国药学会循证药学专业委员会第九届学术年会的通知（第二轮）",
+      "type": "conference",
+      "domains": [
+        "医学药学"
+      ],
+      "province": "四川",
+      "city": "成都",
+      "venue": "四川省成都市望江宾馆（成都市锦江区下沙河铺街42号）",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-06",
+      "url": "https://www.cpa.org.cn/?do=info&cid=79212",
+      "source_url": "https://www.cpa.org.cn/?do=infolist&classid=270",
+      "source_name": "中国药学会",
+      "source_type": "website",
+      "status": "ended",
+      "fields": [
+        "药学",
+        "临床药学",
+        "药物制剂"
+      ],
+      "keywords": [],
+      "tags": [],
+      "organizer": "中国药学会",
+      "institution": "中国药学会",
+      "organizer_type": "society",
+      "registration_url": "https://www.cpa.org.cn/?do=info&cid=79212",
+      "registration_requirements": [],
+      "materials": [
+        {
+          "type": "summary",
+          "title": "原文/回顾入口",
+          "url": "https://www.cpa.org.cn/?do=info&cid=79212"
+        }
+      ]
+    },
+    {
+      "id": "evt_20261204_82888afd0beb12df",
+      "title": "关于举办第二十六届中国药师周的通知（第二轮）",
+      "type": "conference",
+      "domains": [
+        "医学药学"
+      ],
+      "province": "北京",
+      "city": "北京",
+      "venue": "首都宾馆（北京市东城区前门东大街3号）",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-06",
+      "url": "https://www.cpa.org.cn/?do=info&cid=79189",
+      "source_url": "https://www.cpa.org.cn/?do=infolist&classid=270",
+      "source_name": "中国药学会",
+      "source_type": "website",
+      "status": "ended",
+      "fields": [
+        "药学",
+        "临床药学",
+        "药物制剂"
+      ],
+      "keywords": [],
+      "tags": [],
+      "organizer": "中国药学会",
+      "institution": "中国药学会",
+      "organizer_type": "society",
+      "registration_url": "https://www.cpa.org.cn/?do=info&cid=79189",
+      "registration_requirements": [],
+      "materials": [
+        {
+          "type": "summary",
+          "title": "原文/回顾入口",
+          "url": "https://www.cpa.org.cn/?do=info&cid=79189"
+        }
+      ]
+    },
     {
       "id": "evt_20261127_79b91cfa35915fc5",
       "title": "关于举办2026年中国药学会制药工程专业委员会学术年会的通知（第二轮）",

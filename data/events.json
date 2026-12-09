@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T17:15:34+08:00",
-  "count": 6,
+  "generated_at": "2026-12-09T20:10:36+08:00",
+  "count": 5,
   "events": [
     {
       "id": "evt_20261210_b62c47b0b1754883",
@@ -124,36 +124,6 @@
       "institution": "中国药学会",
       "organizer_type": "society",
       "registration_url": "https://www.cpa.org.cn/?do=info&cid=79156",
-      "registration_requirements": [],
-      "materials": []
-    },
-    {
-      "id": "evt_20261207_a53e177963cb3c69",
-      "title": "关于《中国人工智能学会推荐国际学术会议和国际/国内期刊目录（2026版）》的公示",
-      "type": "conference",
-      "domains": [
-        "AI4Science"
-      ],
-      "province": "北京",
-      "city": "北京",
-      "venue": "北京市海淀区西土城路10号",
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-07",
-      "url": "https://www.caai.cn/site/content/11659.html",
-      "source_url": "https://www.caai.cn/site/term/14.html",
-      "source_name": "中国人工智能学会",
-      "source_type": "website",
-      "status": "ongoing",
-      "fields": [
-        "人工智能",
-        "AI4Science"
-      ],
-      "keywords": [],
-      "tags": [],
-      "organizer": "中国人工智能学会",
-      "institution": "中国人工智能学会",
-      "organizer_type": "society",
-      "registration_url": "https://www.caai.cn/site/content/11659.html",
       "registration_requirements": [],
       "materials": []
     },

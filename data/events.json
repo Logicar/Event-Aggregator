@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T20:10:36+08:00",
+  "generated_at": "2026-12-10T22:56:22+08:00",
   "count": 5,
   "events": [
     {
@@ -19,7 +19,7 @@
       "source_url": "https://www.cpa.org.cn/?do=infolist&classid=270",
       "source_name": "中国药学会",
       "source_type": "website",
-      "status": "upcoming",
+      "status": "ongoing",
       "fields": [
         "药学",
         "临床药学",

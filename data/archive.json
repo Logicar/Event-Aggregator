@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T23:12:22+08:00",
-  "count": 51,
+  "generated_at": "2026-12-13T21:59:44+08:00",
+  "count": 52,
   "events": [
     {
       "id": "evt_20261204_3abbf9eb59538ba5",
@@ -148,6 +148,43 @@
           "type": "summary",
           "title": "原文/回顾入口",
           "url": "https://www.cpa.org.cn/?do=info&cid=79184"
+        }
+      ]
+    },
+    {
+      "id": "evt_20261225_a8df86c8f0895346",
+      "title": "关于举办2026年中国药学会医药知识产权研究专业委员会学术年会的通知（第一轮）",
+      "type": "conference",
+      "domains": [
+        "医学药学"
+      ],
+      "province": "江苏",
+      "city": "南京",
+      "venue": "南京湖滨金陵酒店（南京市江宁区佳湖东路8号）",
+      "start_date": "2026-12-25",
+      "end_date": "2026-12-12",
+      "url": "https://www.cpa.org.cn/?do=info&cid=79173",
+      "source_url": "https://www.cpa.org.cn/?do=infolist&classid=270",
+      "source_name": "中国药学会",
+      "source_type": "website",
+      "status": "ended",
+      "fields": [
+        "药学",
+        "临床药学",
+        "药物制剂"
+      ],
+      "keywords": [],
+      "tags": [],
+      "organizer": "中国药学会",
+      "institution": "中国药学会",
+      "organizer_type": "society",
+      "registration_url": "https://www.cpa.org.cn/?do=info&cid=79173",
+      "registration_requirements": [],
+      "materials": [
+        {
+          "type": "summary",
+          "title": "原文/回顾入口",
+          "url": "https://www.cpa.org.cn/?do=info&cid=79173"
         }
       ]
     },

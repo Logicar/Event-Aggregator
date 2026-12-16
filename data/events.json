@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T03:55:58+08:00",
-  "count": 3,
+  "generated_at": "2026-12-16T20:02:25+08:00",
+  "count": 4,
   "events": [
     {
       "id": "evt_20261221_bbdbc1b852151652",
@@ -62,6 +62,35 @@
       "institution": "中国药学会",
       "organizer_type": "society",
       "registration_url": "https://www.cpa.org.cn/?do=info&cid=79156",
+      "registration_requirements": [],
+      "materials": []
+    },
+    {
+      "id": "evt_20261216_459c507571debcff",
+      "title": "中国植物学会关于2026年度重要学术会议拟推荐会议的公示",
+      "type": "conference",
+      "domains": [
+        "生命科学"
+      ],
+      "province": "北京",
+      "city": "北京",
+      "venue": "北京市海淀区香山南辛村20号水杉楼215",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "url": "http://www.botany.org.cn/xwzx/tzgg/202612/t20261216_869921.html",
+      "source_url": "http://www.botany.org.cn/xwzx/tzgg/",
+      "source_name": "中国植物学会",
+      "source_type": "website",
+      "status": "ongoing",
+      "fields": [
+        "植物学"
+      ],
+      "keywords": [],
+      "tags": [],
+      "organizer": "中国植物学会",
+      "institution": "中国植物学会",
+      "organizer_type": "society",
+      "registration_url": "http://www.botany.org.cn/xwzx/tzgg/202612/t20261216_869921.html",
       "registration_requirements": [],
       "materials": []
     },

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T20:02:25+08:00",
-  "count": 51,
+  "generated_at": "2026-12-17T14:46:54+08:00",
+  "count": 52,
   "events": [
     {
       "id": "evt_20261204_3abbf9eb59538ba5",
@@ -1591,6 +1591,41 @@
           "type": "summary",
           "title": "原文/回顾入口",
           "url": "https://www.gsc.ac.cn/site-cciubsofficial/c199"
+        }
+      ]
+    },
+    {
+      "id": "evt_20261216_459c507571debcff",
+      "title": "中国植物学会关于2026年度重要学术会议拟推荐会议的公示",
+      "type": "conference",
+      "domains": [
+        "生命科学"
+      ],
+      "province": "北京",
+      "city": "北京",
+      "venue": "北京市海淀区香山南辛村20号水杉楼215",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "url": "http://www.botany.org.cn/xwzx/tzgg/202612/t20261216_869921.html",
+      "source_url": "http://www.botany.org.cn/xwzx/tzgg/",
+      "source_name": "中国植物学会",
+      "source_type": "website",
+      "status": "ended",
+      "fields": [
+        "植物学"
+      ],
+      "keywords": [],
+      "tags": [],
+      "organizer": "中国植物学会",
+      "institution": "中国植物学会",
+      "organizer_type": "society",
+      "registration_url": "http://www.botany.org.cn/xwzx/tzgg/202612/t20261216_869921.html",
+      "registration_requirements": [],
+      "materials": [
+        {
+          "type": "summary",
+          "title": "原文/回顾入口",
+          "url": "http://www.botany.org.cn/xwzx/tzgg/202612/t20261216_869921.html"
         }
       ]
     },

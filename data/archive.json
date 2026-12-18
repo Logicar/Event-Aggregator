@@ -1,8 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T14:46:54+08:00",
+  "generated_at": "2026-12-18T14:01:46+08:00",
   "count": 52,
   "events": [
+    {
+      "id": "evt_20261225_26892f75866203c2",
+      "title": "关于举办2026年中国药学会医药知识产权研究专业委员会学术年会的通知(第二轮)",
+      "type": "conference",
+      "domains": [
+        "医学药学"
+      ],
+      "province": "江苏",
+      "city": "南京",
+      "venue": "南京湖滨金陵饭店（南京市江宁区佳湖东路8号）",
+      "start_date": "2026-12-25",
+      "end_date": "2026-12-12",
+      "url": "https://www.cpa.org.cn/?do=info&cid=79236",
+      "source_url": "https://www.cpa.org.cn/?do=infolist&classid=270",
+      "source_name": "中国药学会",
+      "source_type": "website",
+      "status": "ended",
+      "fields": [
+        "药学",
+        "临床药学",
+        "药物制剂"
+      ],
+      "keywords": [],
+      "tags": [],
+      "organizer": "中国药学会",
+      "institution": "中国药学会",
+      "organizer_type": "society",
+      "registration_url": "https://www.cpa.org.cn/?do=info&cid=79236",
+      "registration_requirements": [],
+      "materials": [
+        {
+          "type": "summary",
+          "title": "原文/回顾入口",
+          "url": "https://www.cpa.org.cn/?do=info&cid=79236"
+        }
+      ]
+    },
     {
       "id": "evt_20261204_3abbf9eb59538ba5",
       "title": "关于召开2026年中国药学会药物经济学专业委员会学术年会暨第十届药物经济学青年学者交流会的通知（第二轮）",
@@ -222,43 +259,6 @@
           "type": "summary",
           "title": "原文/回顾入口",
           "url": "https://www.cpa.org.cn/?do=info&cid=79173"
-        }
-      ]
-    },
-    {
-      "id": "evt_20261116_d36e7a649e967927",
-      "title": "关于召开第十届中国药学会基层医院药学学术年会的通知（第二轮）",
-      "type": "conference",
-      "domains": [
-        "医学药学"
-      ],
-      "province": "浙江",
-      "city": "宁波",
-      "venue": "宁波南苑饭店（浙江省宁波市海曙区灵桥路2号",
-      "start_date": "2026-11-16",
-      "end_date": "2026-11-22",
-      "url": "https://www.cpa.org.cn/?do=info&cid=79160",
-      "source_url": "https://www.cpa.org.cn/?do=infolist&classid=270",
-      "source_name": "中国药学会",
-      "source_type": "website",
-      "status": "ended",
-      "fields": [
-        "药学",
-        "临床药学",
-        "药物制剂"
-      ],
-      "keywords": [],
-      "tags": [],
-      "organizer": "中国药学会",
-      "institution": "中国药学会",
-      "organizer_type": "society",
-      "registration_url": "https://www.cpa.org.cn/?do=info&cid=79160",
-      "registration_requirements": [],
-      "materials": [
-        {
-          "type": "summary",
-          "title": "原文/回顾入口",
-          "url": "https://www.cpa.org.cn/?do=info&cid=79160"
         }
       ]
     },

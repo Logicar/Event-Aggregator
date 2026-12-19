@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T14:01:46+08:00",
-  "count": 52,
+  "generated_at": "2026-12-19T13:50:36+08:00",
+  "count": 51,
   "events": [
     {
       "id": "evt_20261225_26892f75866203c2",
@@ -1801,41 +1801,6 @@
           "type": "summary",
           "title": "原文/回顾入口",
           "url": "http://www.botany.org.cn/xwzx/tzgg/202609/t20260928_858460.html"
-        }
-      ]
-    },
-    {
-      "id": "evt_20260824_9773520d37fb02ed",
-      "title": "2026年中国植物园学术年会第三轮通知",
-      "type": "conference",
-      "domains": [
-        "生命科学"
-      ],
-      "province": "青海",
-      "city": "西宁",
-      "venue": "青海省西宁市城西区五四西路",
-      "start_date": "2026-08-24",
-      "end_date": "2026-08-27",
-      "url": "http://www.botany.org.cn/xwzx/tzgg/202608/t20260813_853575.html",
-      "source_url": "http://www.botany.org.cn/xwzx/tzgg/",
-      "source_name": "中国植物学会",
-      "source_type": "website",
-      "status": "ended",
-      "fields": [
-        "植物学"
-      ],
-      "keywords": [],
-      "tags": [],
-      "organizer": "中国植物学会",
-      "institution": "中国植物学会",
-      "organizer_type": "society",
-      "registration_url": "http://www.botany.org.cn/xwzx/tzgg/202608/t20260813_853575.html",
-      "registration_requirements": [],
-      "materials": [
-        {
-          "type": "summary",
-          "title": "原文/回顾入口",
-          "url": "http://www.botany.org.cn/xwzx/tzgg/202608/t20260813_853575.html"
         }
       ]
     }

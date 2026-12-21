@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T13:47:18+08:00",
-  "count": 51,
+  "generated_at": "2026-12-21T14:37:33+08:00",
+  "count": 52,
   "events": [
     {
       "id": "evt_20261225_26892f75866203c2",
@@ -1626,6 +1626,41 @@
           "type": "summary",
           "title": "原文/回顾入口",
           "url": "http://www.botany.org.cn/xwzx/tzgg/202612/t20261216_869921.html"
+        }
+      ]
+    },
+    {
+      "id": "evt_20261217_c369cd8bde5a17ff",
+      "title": "早期优惠延迟至11月10日‌|第三届植物科学前沿学术大会第二轮通知",
+      "type": "conference",
+      "domains": [
+        "生命科学"
+      ],
+      "province": "福建",
+      "city": "福州",
+      "venue": "福建省福州市闽江世纪金源会展中心大饭店",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-20",
+      "url": "http://www.botany.org.cn/xwzx/tzgg/202610/t20261030_863524.html",
+      "source_url": "http://www.botany.org.cn/xwzx/tzgg/",
+      "source_name": "中国植物学会",
+      "source_type": "website",
+      "status": "ended",
+      "fields": [
+        "植物学"
+      ],
+      "keywords": [],
+      "tags": [],
+      "organizer": "中国植物学会",
+      "institution": "中国植物学会",
+      "organizer_type": "society",
+      "registration_url": "http://www.botany.org.cn/xwzx/tzgg/202610/t20261030_863524.html",
+      "registration_requirements": [],
+      "materials": [
+        {
+          "type": "summary",
+          "title": "原文/回顾入口",
+          "url": "http://www.botany.org.cn/xwzx/tzgg/202610/t20261030_863524.html"
         }
       ]
     },

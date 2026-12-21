@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T13:47:18+08:00",
-  "count": 3,
+  "generated_at": "2026-12-21T14:37:33+08:00",
+  "count": 2,
   "events": [
     {
       "id": "evt_20261221_b14a4dc30f693cf8",
@@ -19,7 +19,7 @@
       "source_url": "https://www.cpa.org.cn/?do=infolist&classid=270",
       "source_name": "中国药学会",
       "source_type": "website",
-      "status": "upcoming",
+      "status": "ongoing",
       "fields": [
         "药学",
         "临床药学",
@@ -50,7 +50,7 @@
       "source_url": "https://www.cpa.org.cn/?do=infolist&classid=270",
       "source_name": "中国药学会",
       "source_type": "website",
-      "status": "upcoming",
+      "status": "ongoing",
       "fields": [
         "药学",
         "临床药学",
@@ -62,35 +62,6 @@
       "institution": "中国药学会",
       "organizer_type": "society",
       "registration_url": "https://www.cpa.org.cn/?do=info&cid=79178",
-      "registration_requirements": [],
-      "materials": []
-    },
-    {
-      "id": "evt_20261217_c369cd8bde5a17ff",
-      "title": "早期优惠延迟至11月10日‌|第三届植物科学前沿学术大会第二轮通知",
-      "type": "conference",
-      "domains": [
-        "生命科学"
-      ],
-      "province": "福建",
-      "city": "福州",
-      "venue": "福建省福州市闽江世纪金源会展中心大饭店",
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-20",
-      "url": "http://www.botany.org.cn/xwzx/tzgg/202610/t20261030_863524.html",
-      "source_url": "http://www.botany.org.cn/xwzx/tzgg/",
-      "source_name": "中国植物学会",
-      "source_type": "website",
-      "status": "ongoing",
-      "fields": [
-        "植物学"
-      ],
-      "keywords": [],
-      "tags": [],
-      "organizer": "中国植物学会",
-      "institution": "中国植物学会",
-      "organizer_type": "society",
-      "registration_url": "http://www.botany.org.cn/xwzx/tzgg/202610/t20261030_863524.html",
       "registration_requirements": [],
       "materials": []
     }

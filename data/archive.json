@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T14:37:33+08:00",
-  "count": 52,
+  "generated_at": "2026-12-23T14:46:02+08:00",
+  "count": 54,
   "events": [
     {
       "id": "evt_20261225_26892f75866203c2",
@@ -37,6 +37,43 @@
           "type": "summary",
           "title": "原文/回顾入口",
           "url": "https://www.cpa.org.cn/?do=info&cid=79236"
+        }
+      ]
+    },
+    {
+      "id": "evt_20261221_b14a4dc30f693cf8",
+      "title": "关于召开2026年中国药学会民族药专业委员会学术会议的通知（第二轮）",
+      "type": "conference",
+      "domains": [
+        "医学药学"
+      ],
+      "province": "云南",
+      "city": "昆明",
+      "venue": "待确认",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-22",
+      "url": "https://www.cpa.org.cn/?do=info&cid=79235",
+      "source_url": "https://www.cpa.org.cn/?do=infolist&classid=270",
+      "source_name": "中国药学会",
+      "source_type": "website",
+      "status": "ended",
+      "fields": [
+        "药学",
+        "临床药学",
+        "药物制剂"
+      ],
+      "keywords": [],
+      "tags": [],
+      "organizer": "中国药学会",
+      "institution": "中国药学会",
+      "organizer_type": "society",
+      "registration_url": "https://www.cpa.org.cn/?do=info&cid=79235",
+      "registration_requirements": [],
+      "materials": [
+        {
+          "type": "summary",
+          "title": "原文/回顾入口",
+          "url": "https://www.cpa.org.cn/?do=info&cid=79235"
         }
       ]
     },
@@ -185,6 +222,43 @@
           "type": "summary",
           "title": "原文/回顾入口",
           "url": "https://www.cpa.org.cn/?do=info&cid=79189"
+        }
+      ]
+    },
+    {
+      "id": "evt_20261221_bbdbc1b852151652",
+      "title": "关于召开2026年中国药学会民族药专业委员会学术会议的通知（第一轮）",
+      "type": "conference",
+      "domains": [
+        "医学药学"
+      ],
+      "province": "云南",
+      "city": "昆明",
+      "venue": "待确认",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-22",
+      "url": "https://www.cpa.org.cn/?do=info&cid=79178",
+      "source_url": "https://www.cpa.org.cn/?do=infolist&classid=270",
+      "source_name": "中国药学会",
+      "source_type": "website",
+      "status": "ended",
+      "fields": [
+        "药学",
+        "临床药学",
+        "药物制剂"
+      ],
+      "keywords": [],
+      "tags": [],
+      "organizer": "中国药学会",
+      "institution": "中国药学会",
+      "organizer_type": "society",
+      "registration_url": "https://www.cpa.org.cn/?do=info&cid=79178",
+      "registration_requirements": [],
+      "materials": [
+        {
+          "type": "summary",
+          "title": "原文/回顾入口",
+          "url": "https://www.cpa.org.cn/?do=info&cid=79178"
         }
       ]
     },
@@ -1595,41 +1669,6 @@
       ]
     },
     {
-      "id": "evt_20261216_459c507571debcff",
-      "title": "中国植物学会关于2026年度重要学术会议拟推荐会议的公示",
-      "type": "conference",
-      "domains": [
-        "生命科学"
-      ],
-      "province": "北京",
-      "city": "北京",
-      "venue": "北京市海淀区香山南辛村20号水杉楼215",
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "url": "http://www.botany.org.cn/xwzx/tzgg/202612/t20261216_869921.html",
-      "source_url": "http://www.botany.org.cn/xwzx/tzgg/",
-      "source_name": "中国植物学会",
-      "source_type": "website",
-      "status": "ended",
-      "fields": [
-        "植物学"
-      ],
-      "keywords": [],
-      "tags": [],
-      "organizer": "中国植物学会",
-      "institution": "中国植物学会",
-      "organizer_type": "society",
-      "registration_url": "http://www.botany.org.cn/xwzx/tzgg/202612/t20261216_869921.html",
-      "registration_requirements": [],
-      "materials": [
-        {
-          "type": "summary",
-          "title": "原文/回顾入口",
-          "url": "http://www.botany.org.cn/xwzx/tzgg/202612/t20261216_869921.html"
-        }
-      ]
-    },
-    {
       "id": "evt_20261217_c369cd8bde5a17ff",
       "title": "早期优惠延迟至11月10日‌|第三届植物科学前沿学术大会第二轮通知",
       "type": "conference",
@@ -1836,6 +1875,41 @@
           "type": "summary",
           "title": "原文/回顾入口",
           "url": "http://www.botany.org.cn/xwzx/tzgg/202609/t20260928_858460.html"
+        }
+      ]
+    },
+    {
+      "id": "evt_20260824_9773520d37fb02ed",
+      "title": "2026年中国植物园学术年会第三轮通知",
+      "type": "conference",
+      "domains": [
+        "生命科学"
+      ],
+      "province": "青海",
+      "city": "西宁",
+      "venue": "青海省西宁市城西区五四西路",
+      "start_date": "2026-08-24",
+      "end_date": "2026-08-27",
+      "url": "http://www.botany.org.cn/xwzx/tzgg/202608/t20260813_853575.html",
+      "source_url": "http://www.botany.org.cn/xwzx/tzgg/",
+      "source_name": "中国植物学会",
+      "source_type": "website",
+      "status": "ended",
+      "fields": [
+        "植物学"
+      ],
+      "keywords": [],
+      "tags": [],
+      "organizer": "中国植物学会",
+      "institution": "中国植物学会",
+      "organizer_type": "society",
+      "registration_url": "http://www.botany.org.cn/xwzx/tzgg/202608/t20260813_853575.html",
+      "registration_requirements": [],
+      "materials": [
+        {
+          "type": "summary",
+          "title": "原文/回顾入口",
+          "url": "http://www.botany.org.cn/xwzx/tzgg/202608/t20260813_853575.html"
         }
       ]
     }

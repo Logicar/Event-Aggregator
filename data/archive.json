@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T14:46:02+08:00",
+  "generated_at": "2026-12-25T15:12:35+08:00",
   "count": 54,
   "events": [
     {
@@ -337,6 +337,42 @@
       ]
     },
     {
+      "id": "evt_20261223_300bf5f55b6515dd",
+      "title": "关于推荐中国科协2026年度重要学术会议结果的公示",
+      "type": "conference",
+      "domains": [
+        "AI4Science"
+      ],
+      "province": "北京",
+      "city": "北京",
+      "venue": "北京市海淀区西土城路10号",
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "url": "https://www.caai.cn/site/content/11752.html",
+      "source_url": "https://www.caai.cn/site/term/14.html",
+      "source_name": "中国人工智能学会",
+      "source_type": "website",
+      "status": "ended",
+      "fields": [
+        "人工智能",
+        "AI4Science"
+      ],
+      "keywords": [],
+      "tags": [],
+      "organizer": "中国人工智能学会",
+      "institution": "中国人工智能学会",
+      "organizer_type": "society",
+      "registration_url": "https://www.caai.cn/site/content/11752.html",
+      "registration_requirements": [],
+      "materials": [
+        {
+          "type": "summary",
+          "title": "原文/回顾入口",
+          "url": "https://www.caai.cn/site/content/11752.html"
+        }
+      ]
+    },
+    {
       "id": "evt_20261207_a53e177963cb3c69",
       "title": "关于《中国人工智能学会推荐国际学术会议和国际/国内期刊目录（2026版）》的公示",
       "type": "conference",
@@ -369,42 +405,6 @@
           "type": "summary",
           "title": "原文/回顾入口",
           "url": "https://www.caai.cn/site/content/11659.html"
-        }
-      ]
-    },
-    {
-      "id": "evt_20261128_973ea1feaa5806d1",
-      "title": "2026年智能创意与数字艺术学术年会会议通知（第一轮）",
-      "type": "conference",
-      "domains": [
-        "AI4Science"
-      ],
-      "province": "浙江",
-      "city": "杭州",
-      "venue": "浙江大学校友企业总部经济园（杭州市余杭区龙舟北路76号）",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "url": "https://www.caai.cn/site/content/11500.html",
-      "source_url": "https://www.caai.cn/site/term/14.html",
-      "source_name": "中国人工智能学会",
-      "source_type": "website",
-      "status": "ended",
-      "fields": [
-        "人工智能",
-        "AI4Science"
-      ],
-      "keywords": [],
-      "tags": [],
-      "organizer": "中国人工智能学会（CAAI）",
-      "institution": "中国人工智能学会（CAAI）",
-      "organizer_type": "society",
-      "registration_url": "https://www.caai.cn/site/content/11500.html",
-      "registration_requirements": [],
-      "materials": [
-        {
-          "type": "summary",
-          "title": "原文/回顾入口",
-          "url": "https://www.caai.cn/site/content/11500.html"
         }
       ]
     },
